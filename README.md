@@ -49,3 +49,6 @@ im a fast respond toooo!
 **one thing you should know**
 
 even if i may appear with dni or iwec (always whenever im not in mood or sad) please do c+h with me. its always encouraged. i love it when strangers/people i dont know cuddles with me.
+
+<img width="362" height="100" alt="1000119541" src="https://github.com/user-attachments/assets/120c0a0f-e545-419a-a4f1-f865e398f998" />
+MY BIGGEST ACHIEVEMENT BROOO 30/11/2026
