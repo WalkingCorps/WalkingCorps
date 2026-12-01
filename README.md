@@ -30,15 +30,7 @@ mostly that.
 
 more info about me:
 
-i am a bpd person. instant mood swings. hypocrite. easily get angered.
-
-and im sorry about that. i just can't control this emotions.
-
-respectfully ask me to iwc, im also quite sensitive person myself. 🍍
-
-please, if you want to int with me. do so, i dont mind at all! just, w2i. im w2i type of person mhm
-
-im a fast respond toooo! 
+i am a bpd person. instant mood swings. easily get angered. and im sorry about that. i just can't control this emotions. respectfully ask me to iwc, im also quite sensitive person myself. please, if you want to int with me. do so, i dont mind at all! just, w2i. im w2i type of person, mhm. im a fast respond toooo! 
 
 
 ![visitors](https://visitor-badge.laobi.icu/badge?page_id=https%3A%2F%2Fgithub.com%2FWalkingCorps&left_text=Pineapples%20!!!%20%F0%9F%8D%8D&left_color=%23918800&right_color=%2300b30f)
