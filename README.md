@@ -20,12 +20,6 @@ SHIPS I LIKE
 
 -shadow milk cookie selfcest. ex: shadowfount
 
-SHIPS I DESPISE/DISLIKE
-
--'shadowvanilla' I DON'T LIKE SEEING THOSE SHIPS that i get so overwhelmed.
-
-mostly that.
-
 ----------
 
 more info about me:
