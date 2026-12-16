@@ -1,13 +1,16 @@
-have you no pride 💔👹🍍<img width="720" height="610" alt="1000114121" src="https://github.com/user-attachments/assets/5757df33-a2ee-431d-8bf5-b357e42c5113" />
+# helloooo ෆ(●⁠´w`⁠●)ෆ
+
 -----------
 
 DNI / IWEC
 
 -i hate shippers that ship mlm just because they like 'yaoi'. WHEN the other guy clearly doesn't have any feelings for the second guy 
 
--problematic ppl. ex: sh
+-problematic ppl. 
 
 -underage person. under 16
+
+### -DNI IF YOURE SO DIFFICULT TO HANDLE AND COULDN'T LISTEN TO THINGS BRO.
 
 -----------
 🍍 🍍 🍍 🍍 🍍 🍍 🍍 🍍 🍍 🍍 🍍 🍍
