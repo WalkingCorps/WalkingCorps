@@ -12,6 +12,8 @@ DNI / IWEC
 
 ### -DNI IF YOURE SO DIFFICULT TO HANDLE AND COULDN'T LISTEN TO THINGS BRO.
 
+## -DNI VERY AVOIDANT PEOPLE AND AVOIDANT FOR NO REASON
+
 -----------
 🍍 🍍 🍍 🍍 🍍 🍍 🍍 🍍 🍍 🍍 🍍 🍍
 🍍 🍍 🍍 🍍 🍍 🍍 🍍 🍍 🍍 🍍 🍍 🍍
